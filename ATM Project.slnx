@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path="Project Benk Extension/MyFile.txt" />
+  </Folder>
+  <Project Path="ATM Project.vcxproj" />
+</Solution>
